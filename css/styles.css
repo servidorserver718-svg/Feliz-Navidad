@@ -1029,7 +1029,7 @@ audio {
 }
 
 .trip-reveal {
-  max-width: 650px;
+  max-width: 720px;
   margin: 40px auto 0;
   animation: revealCard 1s ease both;
 }
@@ -1037,82 +1037,145 @@ audio {
 .trip-card {
   position: relative;
   overflow: hidden;
-  padding: 55px 30px;
-  background: linear-gradient(145deg, #fffaf2, #fdf0e9);
-  border: 1px solid #d9b9ad;
-  outline: 1px solid #d9b9ad;
-  outline-offset: 7px;
-  box-shadow: 0 25px 65px #76534a1c;
+  padding: 62px 56px 55px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 228, 188, .18), transparent 35%),
+    linear-gradient(145deg, #53242e, #7b3440 58%, #48202a);
+  border: 1px solid rgba(255, 224, 180, .65);
+  outline: 1px solid rgba(255, 224, 180, .28);
+  outline-offset: 8px;
+  box-shadow: 0 32px 80px rgba(89, 43, 49, .34);
+  color: #fffaf4;
+}
+
+.trip-card-glow {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  top: -170px;
+  left: calc(50% - 125px);
+  border-radius: 50%;
+  background: #fff0ca;
+  filter: blur(55px);
+  opacity: .35;
 }
 
 .trip-kicker {
+  position: relative;
   font-size: 9px;
-  letter-spacing: 2px;
-  color: var(--rose);
+  letter-spacing: 3px;
+  color: #efd0a8;
 }
 
 .trip-sun {
   font-size: 55px;
-  color: #d29a66;
+  color: #f1c27d;
   margin: 15px 0;
+  text-shadow: 0 0 28px rgba(241, 194, 125, .55);
 }
 
 .trip-script {
   font-family: 'Great Vibes', cursive;
-  color: var(--rose);
-  font-size: 43px;
+  color: #e8baa8;
+  font-size: 44px;
   margin: 10px 0;
 }
 
 .trip-card h3 {
+  max-width: 540px;
+  margin: 12px auto 0;
   font-family: 'Cormorant Garamond', serif;
-  font-size: clamp(55px, 11vw, 85px);
-  letter-spacing: 8px;
-  color: var(--wine);
+  font-size: clamp(38px, 7vw, 58px);
+  line-height: .95;
+  letter-spacing: 2px;
+  color: #fff7e9;
   font-weight: 500;
 }
 
 .trip-location {
   font-size: 9px;
-  letter-spacing: 4px;
-  color: var(--muted);
-  margin: 10px 0 25px;
+  letter-spacing: 3px;
+  line-height: 1.8;
+  color: #ddb6ad;
+  margin: 18px auto 25px;
+  max-width: 520px;
 }
 
 .trip-decoration {
-  color: var(--rose);
+  color: #e8bd91;
   letter-spacing: 8px;
 }
 
 .trip-copy {
-  max-width: 440px;
-  margin: 25px auto;
+  max-width: 500px;
+  margin: 30px auto 0;
   font-family: 'Cormorant Garamond', serif;
-  font-size: 24px;
-  line-height: 1.6;
-  color: var(--ink);
+  font-size: 21px;
+  line-height: 1.55;
+  color: #fff8f2;
+  text-align: left;
+}
+
+.trip-copy p {
+  margin: 18px 0;
+}
+
+.trip-copy strong {
+  color: #f1c27d;
+  font-weight: 600;
+}
+
+.trip-copy .trip-lead {
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 36px;
+  line-height: 1.15;
+  color: #f3d4b4;
+  margin: 0 0 28px;
+}
+
+.trip-thought {
+  margin: 28px 0;
+  padding: 22px 24px;
+  border-left: 2px solid #e8bd91;
+  background: rgba(255, 255, 255, .07);
+  text-align: left;
+}
+
+.trip-thought span {
+  display: block;
+  margin-bottom: 8px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 8px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #e8bd91;
+}
+
+.trip-thought p {
+  margin: 0;
 }
 
 .trip-divider {
-  width: 70px;
+  width: 90px;
   height: 1px;
-  background: #d7b8aa;
-  margin: 25px auto;
+  background: linear-gradient(90deg, transparent, #e8bd91, transparent);
+  margin: 35px auto 20px;
 }
 
 .trip-final {
   font-family: 'Great Vibes', cursive;
-  font-size: 34px;
-  color: var(--red);
+  font-size: 38px;
+  color: #f1c27d;
 }
 
 .trip-signature {
   display: inline-block;
   margin-top: 25px;
   padding: 12px 18px;
-  border: 1px solid #c58e89;
+  border: 1px solid #e8bd91;
   border-radius: 50%;
-  color: var(--wine);
+  color: #fff7e9;
   font-size: 12px;
   transform: rotate(-8deg);
 }
@@ -1265,11 +1328,15 @@ footer span {
   }
 
   .trip-card {
-    padding: 45px 20px;
+    padding: 48px 22px 42px;
   }
 
   .trip-card h3 {
-    letter-spacing: 4px;
+    letter-spacing: 1px;
+  }
+
+  .trip-copy {
+    font-size: 19px;
   }
 }
 

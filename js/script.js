@@ -209,7 +209,7 @@ giftButton.addEventListener('click', () => {
   giftButton.setAttribute('aria-expanded', 'true');
 
   giftButton.querySelector('.gift-hint').textContent =
-    '¡PREPARA ESA MALETA, CACHAQUITA! ♡';
+    '¡ESTO RECIÉN EMPIEZA, CACHAQUITA! ♡';
 
   // Pequeña pausa para disfrutar la apertura.
   setTimeout(() => {
