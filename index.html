@@ -4,519 +4,328 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f0e9">
-  <meta name="description" content="Una historia especial para Cachaquita.">
-  <title>Cachaquita ♡ Nuestra historia</title>
-
+  <meta name="theme-color" content="#fff8f5">
+  <title>Para mi Cachaquita ♡</title>
+  <link rel="stylesheet" href="css/styles.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 </head>
-
 <body>
 
-  <div class="page-loader" id="page-loader">
-    <div class="loader-heart">♡</div>
-    <p>Preparando algo para ti...</p>
-  </div>
+  <div class="petals" id="petals"></div>
 
-  <div class="reading-progress" id="reading-progress"></div>
-
-  <nav class="navigation">
-    <a href="#inicio" class="nav-logo">C ♡</a>
-    <div class="nav-links">
-      <a href="#historia">Historia</a>
-      <a href="#musica">Música</a>
-      <a href="#tiempo">Tiempo</a>
-      <a href="#fotos">Recuerdos</a>
-      <a href="#carta">Carta</a>
-    </div>
-    <a href="#viaje" class="nav-special">♡ Sorpresa</a>
-  </nav>
-
-  <header class="hero" id="inicio">
-
-    <div class="hero-background"></div>
-    <div class="floating-decor decor-1">✿</div>
-    <div class="floating-decor decor-2">♡</div>
-    <div class="floating-decor decor-3">✧</div>
-    <div class="floating-decor decor-4">❀</div>
-
-    <div class="hero-content">
-      <p class="eyebrow reveal">UNA HISTORIA ESCRITA POR EL DESTINO</p>
-
-      <div class="hero-heart reveal">♡</div>
-
-      <p class="hero-pretitle reveal">Para alguien muy especial...</p>
-
-      <h1 class="reveal">
-        Mi querida
-        <span>Cachaquita</span>
-      </h1>
-
-      <div class="hero-divider reveal">
-        <span>✧</span> ♡ <span>✧</span>
-      </div>
-
-      <p class="hero-copy reveal">
-        No hacen falta fechas especiales para recordarte
-        cuánto significas para mí.
-      </p>
-
-      <a href="#historia" class="primary-button reveal">
-        DESCUBRE NUESTRA HISTORIA
-        <span>↓</span>
-      </a>
-
-      <p class="hero-footer reveal">
-        HECHO CON TODO MI AMOR, PARA TI
-      </p>
-    </div>
-
-    <div class="hero-bottom">DESLIZA PARA DESCUBRIR ♡</div>
+  <header class="topbar">
+    <div class="brand">Para mi Cachaquita <span>♡</span></div>
+    <button class="music-button" id="musicButton" aria-label="Activar o silenciar música">
+      ♫ <span id="musicLabel">Música apagada</span>
+    </button>
   </header>
 
-  <main>
+  <div class="progress-area">
+    <div class="progress-info">
+      <span id="chapterName">Una sorpresa para ti</span>
+      <span id="chapterNumber">01 / 08</span>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+  </div>
 
-    <!-- NUESTRA HISTORIA -->
+  <main id="experience">
 
-    <section class="section story-section" id="historia">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO I · EL COMIENZO</p>
-        <h2>Todo comenzó <span>sin esperarlo...</span></h2>
-        <p class="section-description">
-          Quién iba a pensar que un fin de semana de trabajo
-          se convertiría en el comienzo de algo tan bonito.
+    <!-- PANTALLA 1 -->
+    <section class="screen active" data-title="Una sorpresa para ti">
+      <div class="screen-content cover-content">
+        <span class="eyebrow">27 · DICIEMBRE · 2026</span>
+        <div class="flower-decoration">✿</div>
+        <p class="small-intro">Hay algo que quiero regalarte...</p>
+        <h1>Para mi <span>Cachaquita</span></h1>
+        <p class="subtitle">
+          Hoy preparé algo que quiero que recuerdes para siempre.
         </p>
-      </div>
-
-      <article class="story-paper reveal">
-
-        <div class="paper-decoration">❧</div>
-
-        <div class="story-date">
-          <span>VIERNES</span>
-          <strong>20</strong>
-          <span>MARZO · 2026</span>
-        </div>
-
-        <div class="paper-line"></div>
-
-        <p>
-          Todo comenzó en CascoLoco, aquella tienda de productos
-          para cascos. Tú eras nueva en la empresa y trabajabas de sabatina; yo era fijo.
-        </p>
-
-        <p>
-          Ese viernes mi líder estaba incapacitada y yo no podía
-          quedarme solo, así que me tocó quedar encargado.
-          A ti te enviaron como apoyo y terminamos compartiendo
-          aquel fin de semana de trabajo.
-        </p>
-
-        <p>
-          Lo que parecía una coincidencia terminó siendo el inicio
-          de nuestra historia. Sin planearlo, la vida hizo que
-          nuestros caminos se encontraran.
-        </p>
-
-        <p class="handwriting">
-          Y qué bonito que haya sido así... ♡
-        </p>
-
-        <div class="paper-bottom">UN RECUERDO QUE SIEMPRE GUARDARÉ</div>
-
-      </article>
-
-    </section>
-
-    <!-- MÚSICA -->
-
-    <section class="section music-section" id="musica">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO II · NUESTRA BANDA SONORA</p>
-        <h2>Hay canciones que <span>hablan por nosotros</span></h2>
-        <p class="section-description">
-          Dos canciones que cuando las escucho me llevan a ti directamente.
-        </p>
-      </div>
-
-      <div class="music-list">
-
-        <article class="music-card reveal">
-
-          <div class="vinyl">
-            <div class="vinyl-center">♡</div>
-          </div>
-
-          <div class="music-information">
-            <span class="music-label">01 · NUESTRA CANCIÓN</span>
-            <h3>Bueno, ¿sí se pudo, no? Con indirectas jajaja</h3>
-            <p>Hagámoslo real</p>
-
-            <audio controls preload="metadata">
-              <source src="assets/music/nuestra-cancion.mp3" type="audio/mpeg">
-            </audio>
-          </div>
-
-        </article>
-
-        <article class="music-card reveal">
-
-          <div class="vinyl vinyl-two">
-            <div class="vinyl-center">♡</div>
-          </div>
-
-          <div class="music-information">
-            <span class="music-label">02 · ESA MIRADA TUYA</span>
-            <h3>Ojitos de Playa</h3>
-            <p>Nampa Básico</p>
-
-            <p class="music-dedication">
-              Esta canción me lleva directamente a esa mirada
-              que amo con mi vida entera. Tus ojitos cafés
-              son los más lindos que he visto.
-            </p>
-
-            <audio controls preload="metadata">
-              <source src="assets/music/nuestra-cancion2.mp3" type="audio/mpeg">
-            </audio>
-          </div>
-
-        </article>
-
+        <button class="main-button next-button">
+          Descubrir mi sorpresa <span>♡</span>
+        </button>
+        <p class="bottom-note">Una experiencia hecha con todo mi amor.</p>
       </div>
     </section>
 
-    <!-- CONTADOR -->
+    <!-- PANTALLA 2 -->
+   
+<!-- PANTALLA 2 -->
+<section class="screen" data-title="Una carta para ti">
+  <div class="screen-content letter-content">
+    <span class="eyebrow">UNAS PALABRAS DESDE MI CORAZÓN</span>
 
-    <section class="section time-section" id="tiempo">
+    <div class="letter-envelope" id="letterEnvelope">
+      <div class="envelope-flap"></div>
+      <div class="envelope-body">♡</div>
+    </div>
 
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO III · CADA SEGUNDO CONTIGO</p>
-        <h2>El tiempo a tu lado</h2>
-        <p class="section-description">
-          Desde aquel viernes que cambió tantas cosas...
-        </p>
-      </div>
+    <h2>Hay algo que quiero <span>decirte...</span></h2>
 
-      <div class="counter-date reveal">
-        20 <span>·</span> 03 <span>·</span> 2026
-      </div>
+    <p class="body-copy">
+      No quería dejar pasar este día sin recordarte lo importante
+      que eres para mí.
+    </p>
 
-      <div class="counter reveal">
+    <button class="main-button" id="openLetterButton">
+      Abrir mi carta ♡
+    </button>
 
-        <div class="counter-box">
-          <strong id="days">0</strong>
-          <span>DÍAS</span>
-        </div>
+    <div class="letter-paper hidden" id="letterPaper">
+      <h3>Mi Cachaquita...</h3>
 
-        <div class="counter-box">
-          <strong id="hours">00</strong>
-          <span>HORAS</span>
-        </div>
-
-        <div class="counter-box">
-          <strong id="minutes">00</strong>
-          <span>MINUTOS</span>
-        </div>
-
-        <div class="counter-box">
-          <strong id="seconds">00</strong>
-          <span>SEGUNDOS</span>
-        </div>
-
-      </div>
-
-      <p class="counter-message reveal">
-        Y todavía nos quedan tantos momentos por vivir...
+      <p>
+        Hoy cumples 21 añitos y quisiera poder regalarte el mundo
+        entero, pero mientras tanto quiero regalarte estas palabras.
       </p>
 
-      <div class="counter-heart">♡</div>
+      <p>
+        Quiero que sepas lo feliz que me hace tenerte en mi vida.
+        Amo tus ocurrencias, tus conversaciones interminables,
+        tus berrinches, tus antojos y hasta esas miradas con las
+        que me haces saber que algo no te gustó.
+      </p>
 
-    </section>
+      <p>
+        Me encanta que seas tú, con esa personalidad tan tuya,
+        con tus sueños, tus emociones y todas esas pequeñas cosas
+        que te hacen única.
+      </p>
 
-    <!-- GALERÍA -->
+      <p>
+        Deseo que esta nueva vuelta al sol esté llena de felicidad,
+        oportunidades, aventuras y muchísimos motivos para sonreír.
+        Que nunca dejes de soñar y que siempre recuerdes lo valiosa
+        que eres.
+      </p>
 
-    <section class="section gallery-section" id="fotos">
+      <p>
+        Gracias por existir, por llegar a mi vida y por permitirme
+        compartir tantos momentos contigo.
+      </p>
 
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO IV · NUESTROS INSTANTES</p>
-        <h2>Pequeños recuerdos, <span>grandes sentimientos</span></h2>
-        <p class="section-description">
-          Cada fotografía guarda un instante que quisiera volver a vivir.
-        </p>
-      </div>
+      <h3>Feliz cumpleaños, mi Cachaquita. ♡</h3>
+      <span class="signature">Tu costeñito</span>
+    </div>
 
-      <div class="gallery-grid">
+    <button class="main-button next-button hidden" id="letterContinue">
+      Continuar nuestra historia ♡
+    </button>
+  </div>
+</section>
 
-        <figure class="polaroid reveal">
-          <div class="photo-frame">
-            <img src="assets/images/recuerdo-1.jpg" alt="Nuestro recuerdo">
-          </div>
-          <figcaption>Contigo ♡</figcaption>
-        </figure>
 
-        <figure class="polaroid reveal">
-          <div class="photo-frame">
-            <img src="assets/images/recuerdo-2.jpg" alt="Una noche de confesiones">
-          </div>
-          <figcaption>Una noche de confesiones</figcaption>
-        </figure>
+<!-- CAPÍTULO: NUESTROS RECUERDOS -->
+<section class="screen" data-title="Un pedacito historia">
+  <div class="screen-content gallery-content">
 
-        <figure class="polaroid reveal">
-          <div class="photo-frame">
-            <img src="assets/images/recuerdo-3.jpg" alt="Nuestro recuerdo especial">
-          </div>
-          <figcaption>Pollito de Dairo Moreno jajaja</figcaption>
-        </figure>
+    <span class="eyebrow">CADA RECUERDO TIENE ALGO ESPECIAL</span>
 
-        <figure class="polaroid reveal">
-          <div class="photo-frame">
-            <img src="assets/images/recuerdo-4.jpg" alt="Nosotros">
-          </div>
-          <figcaption>Nosotros ♡</figcaption>
-        </figure>
+    <h2>Un pedacito de <span>historia</span></h2>
 
-      </div>
+    <p class="body-copy">
+      Si pudiera guardar todos los momentos bonitos,
+      elegiría una y otra vez aquellos en los que apareces tú.
+    </p>
 
-    </section>
-
-    <!-- VIDEOS -->
-
-    <section class="section video-section" id="videos">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO V · MOMENTOS INOLVIDABLES</p>
-        <h2>Para volver a <span>vivirlos</span></h2>
-        <p class="section-description">
-          Momentos que llevo tatuados en mi alma.
-          Amé el segundo video... ¿cómo que dominado?
-          Ja, atrevida jajajaja.
-        </p>
-      </div>
-
-      <div class="video-gallery">
-
-        <div class="video-frame reveal">
-          <video controls preload="metadata">
-            <source src="assets/videos/recuerdo-1.mp4" type="video/mp4">
-          </video>
-          <span>UN MOMENTO NUESTRO ♡</span>
-        </div>
-
-        <div class="video-frame reveal">
-          <video controls preload="metadata">
-            <source src="assets/videos/recuerdo-2.mp4" type="video/mp4">
-          </video>
-          <span>JAJAJA, TÚ SABES ♡</span>
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- CARTA -->
-
-    <section class="section letter-section" id="carta">
-
-      <div class="section-heading reveal">
-        <p class="eyebrow">CAPÍTULO VI · DESDE MI CORAZÓN</p>
-        <h2>My Cachaquita <span>lengua larga...</span></h2>
-      </div>
-
-      <article class="love-letter reveal">
-
-        <div class="letter-seal">♡</div>
-
-        <div class="letter-header">
-          UNA CARTA PARA TI
-        </div>
-
-        <p>Mi Cachaquita:</p>
-
-        <p>
-          Hay personas que llegan a nuestra vida sin avisar
-          y terminan cambiándolo todo. Tú fuiste eso para mí:
-          una casualidad que se convirtió en una de las partes
-          más bonitas de mi historia.
-        </p>
-
-        <p>
-          Gracias por cada sonrisa, cada abrazo, cada conversación
-          y por todos esos momentos que hacen que valga la pena
-          seguir escribiendo lo nuestro.
-        </p>
-
-        <p class="letter-end">Con todo mi amor,</p>
-
-        <p class="handwriting signature">
-          Tu costeñito, el único, ¡ok! ♡
-        </p>
-
-        <div class="letter-footer">SIEMPRE NOSOTROS</div>
-
-      </article>
-
-    </section>
-
-    <!-- DEDICATORIA -->
-
-    <section class="dedication-section" id="sorpresa">
-
-      <div class="dedication-inner">
-
-        <p class="eyebrow">UNA ÚLTIMA COSITA...</p>
-
-        <div class="dedication-heart">♡</div>
-
-        <h2>Quiero que recuerdes algo</h2>
-
-        <p class="dedication-intro">
-          Hay algo que nunca quiero que olvides.
-        </p>
-
-        <button class="outline-button" id="surprise-button">
-          TOCA AQUÍ, CACHAQUITA ♡
-        </button>
-
-        <div class="dedication-message" id="surprise-message" hidden>
-
-          <p>
-            Eres la cachaca que reescribió y cambió la historia
-            de este costeño. Aunque dices que soy chibeado porque
-            no hablo tan costeño, esa es mi esencia y, a pesar
-            de todo, aquí seguimos juntos.
-          </p>
-
-          <p>
-            Si pudiera volver a aquel viernes en CascoLoco,
-            volvería a elegir conocerte. Gracias por ser parte
-            de mi vida, por tu historia y por permitirme
-            compartir la mía contigo.
-          </p>
-
-          <strong>Te amo, Cachaquita. ♡</strong>
-
-        </div>
-
-      </div>
-
-    </section>
-
-    <!-- REGALO COVEÑAS -->
-
-    <section class="trip-section" id="viaje">
-
-      <div class="trip-inner">
-
-        <p class="eyebrow">Y PORQUE TODAVÍA HAY MÁS...</p>
-
-        <h2>Te tengo una sorpresa</h2>
-
-        <p class="trip-intro">
-          Hay regalos que se abren con las manos...
-          y otros que se guardan para siempre en el corazón.
-        </p>
-
-        <p class="gift-question">
-          ¿Estás lista para descubrir el tuyo?
-        </p>
-
-        <button
-          class="gift-button"
-          id="gift-button"
-          type="button"
-          aria-expanded="false"
-          aria-controls="trip-reveal"
+    <div class="polaroid-stage">
+      <div class="polaroid" id="polaroid">
+        <img
+          id="galleryImage"
+          src="assets/images/recuerdo-1.webp"
+          alt="Un recuerdo especial"
         >
+        <div class="polaroid-caption" id="galleryCaption">
+          Mi lugar favorito siempre será cerquita de ti. ♡
+        </div>
+      </div>
+    </div>
 
-          <span class="gift-box">
+    <div class="gallery-counter">
+      <span id="galleryNumber">01</span>
+      <span> / 06 </span>
+    </div>
 
-            <span class="gift-base"></span>
-            <span class="gift-ribbon"></span>
-            <span class="gift-lid"></span>
-            <span class="gift-bow"></span>
+    <div class="gallery-controls">
+      <button class="secondary-button" id="galleryPrevious">
+        ← Anterior
+      </button>
 
-          </span>
+      <button class="main-button" id="galleryNext">
+        Otro recuerdo ♡
+      </button>
+    </div>
 
-          <span class="gift-hint">
-            TOCA PARA ABRIR TU REGALO ♡
-          </span>
+    <p class="bottom-note">
+      Seis fotografías, infinitos motivos para sonreír.
+    </p>
 
-        </button>
+    <button class="main-button next-button">
+      Continuar nuestra historia ♡
+    </button>
 
-        <div class="trip-reveal" id="trip-reveal" hidden>
+  </div>
+</section>
 
-          <article class="trip-card">
-            <div class="trip-card-glow"></div>
 
-            <p class="trip-kicker">SÍ, TODAVÍA HAY UNA ÚLTIMA SORPRESA</p>
 
-            <div class="trip-sun" aria-hidden="true">☀</div>
+    <!-- PANTALLA 3 -->
+    <section class="screen" data-title="Nuestra historia">
+      <div class="screen-content">
+        <span class="eyebrow">UN CAPÍTULO DE NUESTRA VIDA</span>
+        <h2>Qué bonito fue <span>encontrarte</span></h2>
+        <div class="memory-card">
+          <div class="memory-icon">♡</div>
+          <p>
+            Desde que llegaste al mundo, comenzaste a escribir una historia
+            que merece ser celebrada. Una historia llena de sueños,
+            ocurrencias, sonrisas, aprendizajes y momentos que te han
+            convertido en la personita tan especial que eres hoy.
+          </p>
+          <p>
+            Me encantaría que nunca olvidaras lo valiosa que eres,
+            lo mucho que puedes lograr y lo bonito que es tenerte en este mundo.
+          </p>
+          <p>
+            Hoy no solamente celebramos tus 21 años, celebramos cada versión de ti:
+            la niña que fuiste, la mujer en la que te estás convirtiendo y todas
+            las cosas maravillosas que todavía te esperan.
+          </p>
+          <p class="signature">
+            <strong>
+              Que nunca te falten motivos para sonreír, sueños por cumplir
+              y personas que te recuerden lo increíble que eres.
+            </strong>
+          </p>
+          <p>
+            Y entre todas las cosas bonitas que tiene la vida, una de mis favoritas
+            es poder verte crecer y celebrar un año más de tu existencia.
+          </p>
+          <p class="signature">Feliz cumpleaños, mi Cachaquita. ♡</p>
+        </div>
+        <button class="main-button next-button">Seguir nuestra historia ♡</button>
+      </div>
+    </section>
 
-            <p class="trip-script">No va a ser fácil descubrirla...</p>
+    <!-- PANTALLA 4 -->
+    <section class="screen" data-title="21 cositas que amo de ti">
+      <div class="screen-content reasons-content">
+        <span class="eyebrow">MIS 21 RAZONES FAVORITAS</span>
+        <h2>21 cositas que <span>amo de ti</span></h2>
+        <p class="body-copy">Porque hasta tus pequeñas locuras me enamoran...</p>
 
-            <h3>¿Será tecnología? ¿Una aventura?</h3>
-
-            <p class="trip-location">NO LO SÉ TODAVÍA. PERO ES ALGO QUE QUISIERA DESCUBRIR CONTIGO.</p>
-
-            <div class="trip-decoration" aria-hidden="true">✧ &nbsp; ♡ &nbsp; ✧</div>
-
-            <div class="trip-copy">
-              <p class="trip-lead">Hay regalos que se muestran. Este es uno que se siente.</p>
-
-              <p>
-                Puedes preguntarme o esperar, si no tienes afán.
-                <strong>Yo tampoco tengo prisa cuando se trata de sorprenderte.</strong>
-              </p>
-
-              <div class="trip-thought">
-                <span>Algo muy importante</span>
-                <p>
-                  Alguien me recordó que no todo en la vida se trata de regalos caros,
-                  objetos materiales o grandes lujos.
-                </p>
-              </div>
-
-              <p>
-                También se trata de tiempo, dedicación, intención y, sobre todo,
-                de amor. Una carta y un chocolate pueden significar muchísimo
-                cuando vienen de la persona correcta.
-              </p>
-
-              <p>
-                Porque cuando hay amor de verdad, hasta los detalles más pequeños
-                adquieren un valor enorme. Al final, un gesto hecho con el corazón
-                puede valer mucho más que un millón de lujos.
-              </p>
-            </div>
-
-            <div class="trip-divider"></div>
-
-            <p class="trip-final">Nuestro próximo recuerdo empieza aquí.</p>
-
-            <strong class="trip-signature">TÚ + YO ♡</strong>
-
-          </article>
-
+        <div class="reason-counter">
+          <span id="reasonNumber">01</span>
+          <span class="reason-divider"></span>
+          <span>21</span>
         </div>
 
-      </div>
+        <div class="reason-card" id="reasonCard">
+          <span class="reason-heart">♡</span>
+          <p id="reasonText">Amo lo mucho que hablas...</p>
+        </div>
 
+        <div class="reason-controls">
+          <button class="secondary-button" id="reasonPrevious" disabled>Anterior</button>
+          <button class="main-button" id="reasonNext">La siguiente ♡</button>
+        </div>
+        <p class="bottom-note" id="reasonHint">Una por una, porque todas merecen su momento.</p>
+        <button class="main-button next-button hidden" id="reasonsContinue">
+          Tengo algo más para ti ♡
+        </button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 5 -->
+    <section class="screen" data-title="Celebremos tu vida">
+      <div class="screen-content celebration-content">
+        <span class="eyebrow">HOY SE CELEBRA TU EXISTENCIA</span>
+        <div class="cake">🎂</div>
+        <h2>Que nunca te falten <span>motivos para sonreír</span></h2>
+        <p class="body-copy">
+          Pide un deseo, mi niña. Que este nuevo año de vida
+          te regale aventuras, felicidad, sueños cumplidos
+          y muchísimos momentos bonitos.
+        </p>
+        <button class="main-button" id="celebrateButton">
+          ¡Que comience la celebración! ✨
+        </button>
+        <p class="signature" id="celebrationMessage"></p>
+        <button class="main-button next-button">Tengo un regalo para ti ♡</button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 6 -->
+    <section class="screen" data-title="Un regalo para ti">
+      <div class="screen-content">
+        <span class="eyebrow">HE GUARDADO ALGO ESPECIAL</span>
+        <h2>Esto es <span>para ti...</span></h2>
+        <p class="body-copy">
+          Hay regalos que se envuelven con papel y otros
+          que se preparan con el corazón.
+        </p>
+        <button class="gift-button" id="giftButton" aria-label="Abrir regalo">
+          <span class="gift-box">🎁</span>
+          <span>Toca para descubrirlo</span>
+        </button>
+        <p id="giftMessage" class="gift-message"></p>
+        <button class="main-button next-button" id="giftContinue" disabled>
+          Continuar ♡
+        </button>
+      </div>
+    </section>
+
+    <!-- PANTALLA 7: SECRETO FINAL -->
+    <section class="screen final-screen" data-title="Solo para ti">
+      <div class="screen-content">
+        <span class="eyebrow">EL ÚLTIMO CAPÍTULO</span>
+        <div class="secret-lock" id="secretLock">♡</div>
+        <h2>Una última cosita, <span>mi Cachaquita</span></h2>
+        <p class="body-copy">
+          Llegaste hasta aquí y todavía tengo algo que decirte.
+        </p>
+        <button class="main-button" id="secretButton">
+          Descubrir mi secreto ♡
+        </button>
+        <div class="secret-message hidden" id="secretMessage">
+          <h3>Mi Cachaquita...</h3>
+          <p>
+            No sé cuántos cumpleaños nos permitirá celebrar la vida
+            juntos, pero sí sé que quiero estar presente en muchos
+            de ellos. Quiero seguir escuchándote hablar, verte
+            sonreír, consentirte, acompañarte y enamorarme de esas
+            pequeñas cosas que te hacen única.
+          </p>
+          <p>
+            Nunca olvides lo especial que eres para mí.
+            Feliz cumpleaños, mi niña. Te amo muchísimo.
+          </p>
+          <div class="final-heart">♡</div>
+          <span class="signature">Tu costeñito</span>
+        </div>
+      </div>
     </section>
 
   </main>
 
-  <footer>
-    <p>Hecho con amor, para la persona que cambió mi historia.</p>
-    <span>Siempre nosotros ♡</span>
+  <footer class="navigation">
+    <button class="nav-button" id="previousButton" disabled>← Anterior</button>
+    <span class="nav-heart">♡</span>
+    <button class="nav-button" id="nextButton">Siguiente →</button>
   </footer>
 
+ <audio
+  id="backgroundMusic"
+  loop
+  preload="auto"
+  autoplay
+  playsinline
+>
+  <source src="assets/music/mi-cancion.mp3" type="audio/mpeg">
+</audio>
+  <script src="js/script.js"></script>
 </body>
 </html>
