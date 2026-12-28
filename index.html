@@ -4,328 +4,110 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff8f5">
-  <title>Para mi Cachaquita ♡</title>
+  <meta name="theme-color" content="#512f39">
+  <title>21 Rosas para mi Cachaquita ♡</title>
   <link rel="stylesheet" href="css/styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 </head>
 <body>
 
-  <div class="petals" id="petals"></div>
+  <main class="experience">
 
-  <header class="topbar">
-    <div class="brand">Para mi Cachaquita <span>♡</span></div>
-    <button class="music-button" id="musicButton" aria-label="Activar o silenciar música">
-      ♫ <span id="musicLabel">Música apagada</span>
-    </button>
-  </header>
+    <div class="bouquet-scene" id="bouquetScene">
+      <img
+        class="scene-image"
+        src="assets/images/portada-ramo.png"
+        alt="Un ramo de 21 rosas para mi Cachaquita"
+      >
 
-  <div class="progress-area">
-    <div class="progress-info">
-      <span id="chapterName">Una sorpresa para ti</span>
-      <span id="chapterNumber">01 / 08</span>
-    </div>
-    <div class="progress-track">
-      <div class="progress-fill" id="progressFill"></div>
-    </div>
-  </div>
+      <div class="scene-shade"></div>
 
-  <main id="experience">
+      <div class="hotspots" id="hotspots" aria-label="21 rosas para descubrir"></div>
 
-    <!-- PANTALLA 1 -->
-    <section class="screen active" data-title="Una sorpresa para ti">
-      <div class="screen-content cover-content">
-        <span class="eyebrow">27 · DICIEMBRE · 2026</span>
-        <div class="flower-decoration">✿</div>
-        <p class="small-intro">Hay algo que quiero regalarte...</p>
-        <h1>Para mi <span>Cachaquita</span></h1>
-        <p class="subtitle">
-          Hoy preparé algo que quiero que recuerdes para siempre.
-        </p>
-        <button class="main-button next-button">
-          Descubrir mi sorpresa <span>♡</span>
-        </button>
-        <p class="bottom-note">Una experiencia hecha con todo mi amor.</p>
+      <div class="live-counter">
+        <span class="counter-number" id="progressText">0 / 21</span>
+        <span class="counter-label">Rosas descubiertas</span>
+        <div class="counter-track">
+          <div id="progressFill"></div>
+        </div>
       </div>
-    </section>
 
-    <!-- PANTALLA 2 -->
-   
-<!-- PANTALLA 2 -->
-<section class="screen" data-title="Una carta para ti">
-  <div class="screen-content letter-content">
-    <span class="eyebrow">UNAS PALABRAS DESDE MI CORAZÓN</span>
+      <button class="start-overlay" id="startButton" aria-label="Comenzar mi ramo">
+        Comenzar mi ramo ♡
+      </button>
 
-    <div class="letter-envelope" id="letterEnvelope">
-      <div class="envelope-flap"></div>
-      <div class="envelope-body">♡</div>
+      <div class="start-cover" id="startCover">
+        <div class="cover-content">
+          <img
+  class="cover-rose"
+  src="assets/images/rosa-rosada.png"
+  alt="Rosa rosada"
+>
+          <span class="cover-eyebrow">UN REGALO HECHO CON AMOR</span>
+          <h1>21 Rosas</h1>
+          <p>para mi Cachaquita ♡</p>
+          <span class="cover-line"></span>
+          <span class="cover-invitation">Tengo algo muy especial para ti...</span>
+          <button class="gold-button" id="openBouquet">
+            Comenzar mi ramo ♡
+          </button>
+        </div>
+      </div>
     </div>
 
-    <h2>Hay algo que quiero <span>decirte...</span></h2>
-
-    <p class="body-copy">
-      No quería dejar pasar este día sin recordarte lo importante
-      que eres para mí.
-    </p>
-
-    <button class="main-button" id="openLetterButton">
-      Abrir mi carta ♡
-    </button>
-
-    <div class="letter-paper hidden" id="letterPaper">
-      <h3>Mi Cachaquita...</h3>
-
-      <p>
-        Hoy cumples 21 añitos y quisiera poder regalarte el mundo
-        entero, pero mientras tanto quiero regalarte estas palabras.
-      </p>
-
-      <p>
-        Quiero que sepas lo feliz que me hace tenerte en mi vida.
-        Amo tus ocurrencias, tus conversaciones interminables,
-        tus berrinches, tus antojos y hasta esas miradas con las
-        que me haces saber que algo no te gustó.
-      </p>
-
-      <p>
-        Me encanta que seas tú, con esa personalidad tan tuya,
-        con tus sueños, tus emociones y todas esas pequeñas cosas
-        que te hacen única.
-      </p>
-
-      <p>
-        Deseo que esta nueva vuelta al sol esté llena de felicidad,
-        oportunidades, aventuras y muchísimos motivos para sonreír.
-        Que nunca dejes de soñar y que siempre recuerdes lo valiosa
-        que eres.
-      </p>
-
-      <p>
-        Gracias por existir, por llegar a mi vida y por permitirme
-        compartir tantos momentos contigo.
-      </p>
-
-      <h3>Feliz cumpleaños, mi Cachaquita. ♡</h3>
-      <span class="signature">Tu costeñito</span>
-    </div>
-
-    <button class="main-button next-button hidden" id="letterContinue">
-      Continuar nuestra historia ♡
-    </button>
-  </div>
-</section>
-
-
-<!-- CAPÍTULO: NUESTROS RECUERDOS -->
-<section class="screen" data-title="Un pedacito historia">
-  <div class="screen-content gallery-content">
-
-    <span class="eyebrow">CADA RECUERDO TIENE ALGO ESPECIAL</span>
-
-    <h2>Un pedacito de <span>historia</span></h2>
-
-    <p class="body-copy">
-      Si pudiera guardar todos los momentos bonitos,
-      elegiría una y otra vez aquellos en los que apareces tú.
-    </p>
-
-    <div class="polaroid-stage">
-      <div class="polaroid" id="polaroid">
+    <section class="message-overlay" id="messageOverlay">
+      <article class="message-card">
+        <button class="close-button" id="closeMessage" aria-label="Cerrar">×</button>
         <img
-          id="galleryImage"
-          src="assets/images/recuerdo-1.webp"
-          alt="Un recuerdo especial"
-        >
-        <div class="polaroid-caption" id="galleryCaption">
-          Mi lugar favorito siempre será cerquita de ti. ♡
-        </div>
-      </div>
-    </div>
-
-    <div class="gallery-counter">
-      <span id="galleryNumber">01</span>
-      <span> / 06 </span>
-    </div>
-
-    <div class="gallery-controls">
-      <button class="secondary-button" id="galleryPrevious">
-        ← Anterior
-      </button>
-
-      <button class="main-button" id="galleryNext">
-        Otro recuerdo ♡
-      </button>
-    </div>
-
-    <p class="bottom-note">
-      Seis fotografías, infinitos motivos para sonreír.
-    </p>
-
-    <button class="main-button next-button">
-      Continuar nuestra historia ♡
-    </button>
-
-  </div>
-</section>
-
-
-
-    <!-- PANTALLA 3 -->
-    <section class="screen" data-title="Nuestra historia">
-      <div class="screen-content">
-        <span class="eyebrow">UN CAPÍTULO DE NUESTRA VIDA</span>
-        <h2>Qué bonito fue <span>encontrarte</span></h2>
-        <div class="memory-card">
-          <div class="memory-icon">♡</div>
-          <p>
-            Desde que llegaste al mundo, comenzaste a escribir una historia
-            que merece ser celebrada. Una historia llena de sueños,
-            ocurrencias, sonrisas, aprendizajes y momentos que te han
-            convertido en la personita tan especial que eres hoy.
-          </p>
-          <p>
-            Me encantaría que nunca olvidaras lo valiosa que eres,
-            lo mucho que puedes lograr y lo bonito que es tenerte en este mundo.
-          </p>
-          <p>
-            Hoy no solamente celebramos tus 21 años, celebramos cada versión de ti:
-            la niña que fuiste, la mujer en la que te estás convirtiendo y todas
-            las cosas maravillosas que todavía te esperan.
-          </p>
-          <p class="signature">
-            <strong>
-              Que nunca te falten motivos para sonreír, sueños por cumplir
-              y personas que te recuerden lo increíble que eres.
-            </strong>
-          </p>
-          <p>
-            Y entre todas las cosas bonitas que tiene la vida, una de mis favoritas
-            es poder verte crecer y celebrar un año más de tu existencia.
-          </p>
-          <p class="signature">Feliz cumpleaños, mi Cachaquita. ♡</p>
-        </div>
-        <button class="main-button next-button">Seguir nuestra historia ♡</button>
-      </div>
+  class="message-flower"
+  src="assets/images/rosa-rosada.png"
+  alt="Rosa rosada"
+>
+        <span class="message-number" id="messageNumber">ROSA 01</span>
+        <h2 id="messageTitle"></h2>
+        <p id="messageContent"></p>
+        <button class="gold-button" id="messageContinue">
+          Seguir descubriendo ♡
+        </button>
+      </article>
     </section>
 
-    <!-- PANTALLA 4 -->
-    <section class="screen" data-title="21 cositas que amo de ti">
-      <div class="screen-content reasons-content">
-        <span class="eyebrow">MIS 21 RAZONES FAVORITAS</span>
-        <h2>21 cositas que <span>amo de ti</span></h2>
-        <p class="body-copy">Porque hasta tus pequeñas locuras me enamoran...</p>
+    <section class="final-overlay" id="finalOverlay">
+      <article class="final-card">
+        <span class="message-flower">🌹</span>
+        <span class="message-number">EL CORAZÓN DEL RAMO</span>
+       
+<h2>Mi Cachaquita...</h2>
 
-        <div class="reason-counter">
-          <span id="reasonNumber">01</span>
-          <span class="reason-divider"></span>
-          <span>21</span>
-        </div>
+<p>Si pudiera pedirle algo a la vida para ti, sería que nunca te falten motivos para sonreír, que tus sueños encuentren caminos para cumplirse y que jamás olvides lo maravillosa que eres.</p>
 
-        <div class="reason-card" id="reasonCard">
-          <span class="reason-heart">♡</span>
-          <p id="reasonText">Amo lo mucho que hablas...</p>
-        </div>
+<p>Quisiera que pudieras verte por un instante desde afuera, para que entendieras lo especial que eres. Para que vieras esa niña consentida, penosa, risueña, de carácter fuerte y corazón sensible que lleva tantas cosas bonitas dentro.</p>
 
-        <div class="reason-controls">
-          <button class="secondary-button" id="reasonPrevious" disabled>Anterior</button>
-          <button class="main-button" id="reasonNext">La siguiente ♡</button>
-        </div>
-        <p class="bottom-note" id="reasonHint">Una por una, porque todas merecen su momento.</p>
-        <button class="main-button next-button hidden" id="reasonsContinue">
-          Tengo algo más para ti ♡
-        </button>
-      </div>
+<p>Estas 21 rosas representan pequeños pedacitos de ti. Tus ocurrencias, tus gustos, tus caprichitos, tu manera de hablar, tu sensibilidad y todas esas cositas que te hacen ser una mujer tan única. Pero hay algo que ninguna rosa puede representar por completo: todo lo que vales.</p>
+
+<p>Quiero que nunca sientas que debes cambiar tu manera de ser para merecer cariño, respeto o cosas bonitas. No tienes que ser perfecta, no tienes que tener siempre todo resuelto y tampoco tienes que esconder tus lágrimas. Está bien ser sensible, está bien equivocarse y está bien tener días en los que simplemente necesites descansar.</p>
+
+<p>Deseo que cumplas cada uno de tus sueños, que conozcas lugares hermosos, que te consientas muchísimo, que nunca te falten tus maquillajes, tus heladitos, tus chocolatitos y todas esas pequeñas cosas que te hacen feliz.</p>
+
+<p>Y cuando algún día dudes de ti, vuelve a leer estas palabras: eres mucho más de lo que a veces alcanzas a reconocer. Eres una mujer con una esencia preciosa, con un corazón que merece tranquilidad y con un futuro lleno de posibilidades.</p>
+
+<p>Nunca dejes de florecer, mi niña. No a la velocidad de los demás, no como esperan los demás, sino a tu manera. Porque las flores más bonitas también tienen su propio tiempo para abrirse.</p>
+
+<h3>Que nunca se te olvide lo maravillosa que eres, mi Cachaquita. ♡</h3>
+
+        <span class="signature">Felipito</span>
+        <button class="gold-button" id="backToBouquet">Volver a contemplar mi ramo ♡</button>
+      </article>
     </section>
 
-    <!-- PANTALLA 5 -->
-    <section class="screen" data-title="Celebremos tu vida">
-      <div class="screen-content celebration-content">
-        <span class="eyebrow">HOY SE CELEBRA TU EXISTENCIA</span>
-        <div class="cake">🎂</div>
-        <h2>Que nunca te falten <span>motivos para sonreír</span></h2>
-        <p class="body-copy">
-          Pide un deseo, mi niña. Que este nuevo año de vida
-          te regale aventuras, felicidad, sueños cumplidos
-          y muchísimos momentos bonitos.
-        </p>
-        <button class="main-button" id="celebrateButton">
-          ¡Que comience la celebración! ✨
-        </button>
-        <p class="signature" id="celebrationMessage"></p>
-        <button class="main-button next-button">Tengo un regalo para ti ♡</button>
-      </div>
-    </section>
+    <button class="music-control" id="musicButton">♫ Activar música</button>
+    <audio id="backgroundMusic" loop preload="auto">
+      <source src="assets/music/mi-cancion.mp3" type="audio/mpeg">
+    </audio>
 
-    <!-- PANTALLA 6 -->
-    <section class="screen" data-title="Un regalo para ti">
-      <div class="screen-content">
-        <span class="eyebrow">HE GUARDADO ALGO ESPECIAL</span>
-        <h2>Esto es <span>para ti...</span></h2>
-        <p class="body-copy">
-          Hay regalos que se envuelven con papel y otros
-          que se preparan con el corazón.
-        </p>
-        <button class="gift-button" id="giftButton" aria-label="Abrir regalo">
-          <span class="gift-box">🎁</span>
-          <span>Toca para descubrirlo</span>
-        </button>
-        <p id="giftMessage" class="gift-message"></p>
-        <button class="main-button next-button" id="giftContinue" disabled>
-          Continuar ♡
-        </button>
-      </div>
-    </section>
-
-    <!-- PANTALLA 7: SECRETO FINAL -->
-    <section class="screen final-screen" data-title="Solo para ti">
-      <div class="screen-content">
-        <span class="eyebrow">EL ÚLTIMO CAPÍTULO</span>
-        <div class="secret-lock" id="secretLock">♡</div>
-        <h2>Una última cosita, <span>mi Cachaquita</span></h2>
-        <p class="body-copy">
-          Llegaste hasta aquí y todavía tengo algo que decirte.
-        </p>
-        <button class="main-button" id="secretButton">
-          Descubrir mi secreto ♡
-        </button>
-        <div class="secret-message hidden" id="secretMessage">
-          <h3>Mi Cachaquita...</h3>
-          <p>
-            No sé cuántos cumpleaños nos permitirá celebrar la vida
-            juntos, pero sí sé que quiero estar presente en muchos
-            de ellos. Quiero seguir escuchándote hablar, verte
-            sonreír, consentirte, acompañarte y enamorarme de esas
-            pequeñas cosas que te hacen única.
-          </p>
-          <p>
-            Nunca olvides lo especial que eres para mí.
-            Feliz cumpleaños, mi niña. Te amo muchísimo.
-          </p>
-          <div class="final-heart">♡</div>
-          <span class="signature">Tu costeñito</span>
-        </div>
-      </div>
-    </section>
-
+    <div class="petal-layer" id="petals"></div>
   </main>
 
-  <footer class="navigation">
-    <button class="nav-button" id="previousButton" disabled>← Anterior</button>
-    <span class="nav-heart">♡</span>
-    <button class="nav-button" id="nextButton">Siguiente →</button>
-  </footer>
-
- <audio
-  id="backgroundMusic"
-  loop
-  preload="auto"
-  autoplay
-  playsinline
->
-  <source src="assets/music/mi-cancion.mp3" type="audio/mpeg">
-</audio>
   <script src="js/script.js"></script>
 </body>
 </html>
