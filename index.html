@@ -4,110 +4,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#512f39">
-  <title>21 Rosas para mi Cachaquita ♡</title>
-  <link rel="stylesheet" href="css/styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  <title>Una despedida ♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/script.js" defer></script>
 </head>
+
 <body>
 
-  <main class="experience">
+  <section class="final-overlay" id="finalOverlay">
 
-    <div class="bouquet-scene" id="bouquetScene">
-      <img
-        class="scene-image"
-        src="assets/images/portada-ramo.png"
-        alt="Un ramo de 21 rosas para mi Cachaquita"
-      >
+    <article class="final-card">
 
-      <div class="scene-shade"></div>
+      <div class="card-decoration"></div>
 
-      <div class="hotspots" id="hotspots" aria-label="21 rosas para descubrir"></div>
+      <div class="final-content">
+        <span class="small-heart">♡</span>
 
-      <div class="live-counter">
-        <span class="counter-number" id="progressText">0 / 21</span>
-        <span class="counter-label">Rosas descubiertas</span>
-        <div class="counter-track">
-          <div id="progressFill"></div>
-        </div>
+        <h2>Solo quiero decirte,</h2>
+
+        <p>Adiós, bonita.</p>
+
+        <span class="final-heart">♡</span>
       </div>
 
-      <button class="start-overlay" id="startButton" aria-label="Comenzar mi ramo">
-        Comenzar mi ramo ♡
-      </button>
+    </article>
 
-      <div class="start-cover" id="startCover">
-        <div class="cover-content">
-          <img
-  class="cover-rose"
-  src="assets/images/rosa-rosada.png"
-  alt="Rosa rosada"
->
-          <span class="cover-eyebrow">UN REGALO HECHO CON AMOR</span>
-          <h1>21 Rosas</h1>
-          <p>para mi Cachaquita ♡</p>
-          <span class="cover-line"></span>
-          <span class="cover-invitation">Tengo algo muy especial para ti...</span>
-          <button class="gold-button" id="openBouquet">
-            Comenzar mi ramo ♡
-          </button>
-        </div>
-      </div>
-    </div>
+  </section>
 
-    <section class="message-overlay" id="messageOverlay">
-      <article class="message-card">
-        <button class="close-button" id="closeMessage" aria-label="Cerrar">×</button>
-        <img
-  class="message-flower"
-  src="assets/images/rosa-rosada.png"
-  alt="Rosa rosada"
->
-        <span class="message-number" id="messageNumber">ROSA 01</span>
-        <h2 id="messageTitle"></h2>
-        <p id="messageContent"></p>
-        <button class="gold-button" id="messageContinue">
-          Seguir descubriendo ♡
-        </button>
-      </article>
-    </section>
-
-    <section class="final-overlay" id="finalOverlay">
-      <article class="final-card">
-        <span class="message-flower">🌹</span>
-        <span class="message-number">EL CORAZÓN DEL RAMO</span>
-       
-<h2>Mi Cachaquita...</h2>
-
-<p>Si pudiera pedirle algo a la vida para ti, sería que nunca te falten motivos para sonreír, que tus sueños encuentren caminos para cumplirse y que jamás olvides lo maravillosa que eres.</p>
-
-<p>Quisiera que pudieras verte por un instante desde afuera, para que entendieras lo especial que eres. Para que vieras esa niña consentida, penosa, risueña, de carácter fuerte y corazón sensible que lleva tantas cosas bonitas dentro.</p>
-
-<p>Estas 21 rosas representan pequeños pedacitos de ti. Tus ocurrencias, tus gustos, tus caprichitos, tu manera de hablar, tu sensibilidad y todas esas cositas que te hacen ser una mujer tan única. Pero hay algo que ninguna rosa puede representar por completo: todo lo que vales.</p>
-
-<p>Quiero que nunca sientas que debes cambiar tu manera de ser para merecer cariño, respeto o cosas bonitas. No tienes que ser perfecta, no tienes que tener siempre todo resuelto y tampoco tienes que esconder tus lágrimas. Está bien ser sensible, está bien equivocarse y está bien tener días en los que simplemente necesites descansar.</p>
-
-<p>Deseo que cumplas cada uno de tus sueños, que conozcas lugares hermosos, que te consientas muchísimo, que nunca te falten tus maquillajes, tus heladitos, tus chocolatitos y todas esas pequeñas cosas que te hacen feliz.</p>
-
-<p>Y cuando algún día dudes de ti, vuelve a leer estas palabras: eres mucho más de lo que a veces alcanzas a reconocer. Eres una mujer con una esencia preciosa, con un corazón que merece tranquilidad y con un futuro lleno de posibilidades.</p>
-
-<p>Nunca dejes de florecer, mi niña. No a la velocidad de los demás, no como esperan los demás, sino a tu manera. Porque las flores más bonitas también tienen su propio tiempo para abrirse.</p>
-
-<h3>Que nunca se te olvide lo maravillosa que eres, mi Cachaquita. ♡</h3>
-
-        <span class="signature">Felipito</span>
-        <button class="gold-button" id="backToBouquet">Volver a contemplar mi ramo ♡</button>
-      </article>
-    </section>
-
-    <button class="music-control" id="musicButton">♫ Activar música</button>
-    <audio id="backgroundMusic" loop preload="auto">
-      <source src="assets/music/mi-cancion.mp3" type="audio/mpeg">
-    </audio>
-
-    <div class="petal-layer" id="petals"></div>
-  </main>
-
-  <script src="js/script.js"></script>
 </body>
 </html>

@@ -1,1216 +1,252 @@
 
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
-}
-
-:root {
-  --gold: #e8c58e;
-  --pink: #f4b5c4;
-  --wine: #542d39;
-  --cream: #fff5e9;
+  box-sizing: border-box;
 }
 
 body {
   min-height: 100vh;
-  background: #2c1920;
-  color: var(--cream);
-  font-family: "Poppins", sans-serif;
+  min-height: 100dvh;
+  font-family: "Montserrat", sans-serif;
+  background: #ffffff;
 }
 
-.experience {
+/* PANTALLA BLANCA */
+
+.final-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
   min-height: 100vh;
-  display: grid;
-  place-items: center;
-  padding: 18px;
+  min-height: 100dvh;
+  width: 100%;
+
+  padding: 22px;
+  background: #ffffff;
+
   overflow: hidden;
 }
 
+/* TARJETA */
 
-.bouquet-scene {
-  width: min(780px, 100%);
-  aspect-ratio: 4 / 5;
+.final-card {
   position: relative;
-  overflow: hidden;
-  border: 1px solid #e8c58e88;
-  border-radius: 16px;
-  box-shadow: 0 25px 90px #0008;
-  background: #512f39;
-}
 
-.scene-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  display: block;
-}
+  width: min(410px, 100%);
+  min-height: 260px;
 
-.hotspots {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity .6s ease;
-}
-
-.hotspots.active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.rose-hotspot {
-  position: absolute;
-  width: 10%;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  border: 2px solid transparent;
-  border-radius: 50%;
-  background: transparent;
-  cursor: pointer;
-  z-index: 5;
-}
-
-.rose-hotspot:hover,
-.rose-hotspot:focus-visible {
-  outline: none;
-  border-color: #ffe2a8;
-  background: #ffe2a822;
-  box-shadow: 0 0 22px #ffdfa9;
-  transform: translate(-50%, -50%) scale(1.12);
-}
-
-.rose-hotspot.discovered {
-  border-color: #ffe4ac;
-  background: #ffe5ad22;
-  box-shadow: 0 0 18px #ffd48b;
-}
-
-.rose-hotspot.discovered::after {
-  content: "✓";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: #fff8e9;
-  font-size: 20px;
-  text-shadow: 0 1px 6px #5b2638;
-}
-
-@media (max-width: 650px) {
-  .experience {
-    display: grid;
-    place-items: center;
-    min-height: 100svh;
-    padding: 8px;
-  }
-
-  .bouquet-scene {
-    width: min(100%, calc(100svh * 0.8));
-    aspect-ratio: 4 / 5;
-    height: auto;
-    border-radius: 12px;
-  }
-
-  .rose-hotspot {
-    width: 10%;
-  }
-}
-
-
-.scene-image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-.scene-shade {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(180deg, #29151a12, transparent 70%, #29151a20);
-}
-
-.hotspots {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity .6s ease;
-}
-
-.hotspots.active {
-  opacity: 1;
-  pointer-events: auto;
-}
-
-.rose-hotspot {
-  position: absolute;
-  width: 5.2%;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  border: 2px solid transparent;
-  border-radius: 50%;
-  background: #fff0;
-  cursor: pointer;
-  transition: .3s ease;
-}
-
-.rose-hotspot:hover,
-.rose-hotspot:focus-visible {
-  outline: none;
-  border-color: #ffe2a8;
-  background: #ffe2a822;
-  box-shadow: 0 0 22px #ffdfa9;
-  transform: translate(-50%, -50%) scale(1.15);
-}
-
-.rose-hotspot.discovered {
-  border-color: #ffe4ac;
-  box-shadow: 0 0 18px #ffd48b;
-  background: #ffe5ad22;
-}
-
-.rose-hotspot.discovered::after {
-  content: "✓";
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  color: #fff8e9;
-  font-size: clamp(9px, 1.5vw, 18px);
-  text-shadow: 0 1px 6px #5b2638;
-}
-
-.live-counter {
-  position: absolute;
-  z-index: 3;
-  top: 9%;
-  right: 7%;
-  width: 17%;
-  aspect-ratio: 1;
-  border: 2px solid #eac78e;
-  border-radius: 50%;
-  background: #4b2935d9;
-  box-shadow: 0 0 20px #e8c58e66, inset 0 0 15px #e8c58e22;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  text-align: center;
-  padding: 10px;
-}
 
-.counter-number {
-  font-family: "Playfair Display", serif;
-  font-size: clamp(17px, 3vw, 37px);
-  color: #fff4dd;
-}
-
-.counter-label {
-  font-family: "Playfair Display", serif;
-  font-size: clamp(8px, 1.2vw, 14px);
-}
-
-.counter-track {
-  width: 65%;
-  height: 3px;
-  margin-top: 9px;
-  background: #ffffff44;
-  border-radius: 10px;
-  overflow: hidden;
-}
-
-.counter-track div {
-  width: 0;
-  height: 100%;
-  background: var(--gold);
-  transition: width .4s ease;
-}
-
-.start-overlay {
-  position: absolute;
-  z-index: 4;
-  bottom: 2%;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 32%;
-  height: 8%;
-  opacity: 0;
-  cursor: pointer;
-}
-
-.start-cover {
-  position: absolute;
-  z-index: 8;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  background: linear-gradient(145deg, #47242feF, #744653f0);
-  transition: opacity .9s ease, visibility .9s ease;
-}
-
-.start-cover.closed {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-
-.cover-content {
-  padding: 20px;
-}
-
-.cover-rose {
-  display: block;
-  font-size: clamp(40px, 7vw, 75px);
-  margin-bottom: 15px;
-  filter: drop-shadow(0 0 15px #f4b5c4);
-}
-
-.cover-eyebrow,
-.message-number {
-  display: block;
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 10px;
-  margin-bottom: 12px;
-}
-
-.cover-content h1 {
-  font-family: "Great Vibes", cursive;
-  font-size: clamp(55px, 10vw, 105px);
-  font-weight: 400;
-  color: #f8dfb8;
-  line-height: 1;
-}
-
-.cover-content p {
-  font-family: "Great Vibes", cursive;
-  font-size: clamp(28px, 5vw, 48px);
-  color: #f4c3ce;
-}
-
-.cover-line {
-  display: block;
-  width: 120px;
-  height: 1px;
-  background: var(--gold);
-  margin: 20px auto;
-}
-
-.cover-invitation {
-  display: block;
-  font-family: "Playfair Display", serif;
-  font-style: italic;
-  font-size: 14px;
-  margin-bottom: 25px;
-}
-
-.gold-button {
-  padding: 13px 25px;
-  border: 1px solid #f4d7a5;
-  border-radius: 40px;
-  background: linear-gradient(135deg, #b85b70, #7c354b);
-  color: white;
-  font-family: "Playfair Display", serif;
-  font-size: 15px;
-  box-shadow: 0 5px 22px #1b0c14aa, 0 0 12px #e8c58e66;
-  cursor: pointer;
-  transition: transform .3s, filter .3s;
-}
-
-.gold-button:hover {
-  transform: translateY(-2px);
-  filter: brightness(1.15);
-}
-
-.music-control {
-  position: fixed;
-  z-index: 20;
-  left: 22px;
-  bottom: 20px;
-  padding: 10px 16px;
-  border: 1px solid #e8c58e88;
-  border-radius: 30px;
-  background: #4b2935e8;
-  color: #fff3e2;
-  font-size: 11px;
-  cursor: pointer;
-}
-
-.message-overlay,
-.final-overlay {
-  position: fixed;
-  z-index: 30;
-  inset: 0;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 20px;
-  overflow-y: auto;
-  background: #170c16d9;
-  backdrop-filter: blur(9px);
-}
-
-.message-overlay.visible,
-.final-overlay.visible {
-  display: flex;
-  animation: fadeIn .4s ease;
-}
-
-.message-card,
-.final-card {
-  position: relative;
-  width: min(460px, 100%);
-  padding: 38px 28px;
-  border: 1px solid #e6c18c;
-  border-radius: 22px;
-  background: linear-gradient(145deg, #fff9f1, #f5dfe3);
-  color: #704451;
-  text-align: center;
-  box-shadow: 0 20px 80px #0008;
-  animation: cardIn .45s ease;
-}
-
-.message-flower {
-  display: block;
-  font-size: 48px;
-  margin-bottom: 12px;
-}
-
-.message-card h2,
-.final-card h2 {
-  font-family: "Great Vibes", cursive;
-  font-size: 39px;
-  font-weight: 400;
-  color: #a6536c;
-  margin: 10px 0 15px;
-}
-
-.message-card p,
-.final-card p {
-  font-family: "Playfair Display", serif;
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 12px 0;
-}
-
-.message-card .gold-button,
-.final-card .gold-button {
-  margin-top: 20px;
-}
-
-.close-button {
-  position: absolute;
-  top: 9px;
-  right: 17px;
-  border: 0;
-  background: transparent;
-  color: #92586a;
-  font-size: 30px;
-  cursor: pointer;
-}
-
-.final-card {
-  max-height: 90vh;
-  overflow-y: auto;
-}
-
-.final-card h3 {
-  font-family: "Great Vibes", cursive;
-  font-size: 32px;
-  color: #a6536c;
-  margin-top: 22px;
-}
-
-.signature {
-  display: block;
-  font-family: "Great Vibes", cursive;
-  font-size: 27px;
-  color: #b36c7e;
-  margin-top: 12px;
-}
-
-.petal-layer {
-  position: fixed;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  z-index: 40;
-}
-
-.petal {
-  position: absolute;
-  top: -25px;
-  color: #f3b1c0;
-  animation: fall linear forwards;
-}
-
-@keyframes fall {
-  to {
-    transform: translate(80px, 110vh) rotate(450deg);
-    opacity: 0;
-  }
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-
-@keyframes cardIn {
-  from { opacity: 0; transform: translateY(20px) scale(.94); }
-  to { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-@media (max-width: 650px) {
-  .experience {
-    padding: 0;
-    min-height: 100svh;
-    align-items: center;
-  }
-
-  .bouquet-scene {
-    width: 100%;
-    border-radius: 0;
-    aspect-ratio: 3 / 2;
-  }
-
-  .live-counter {
-    width: 18%;
-    top: 8%;
-    right: 5%;
-  }
-
-  .rose-hotspot {
-    width: 6.5%;
-  }
-
-  .cover-content {
-    padding: 12px;
-  }
-
-  .cover-eyebrow {
-    font-size: 8px;
-    letter-spacing: 2px;
-  }
-
-  .cover-invitation {
-    font-size: 11px;
-  }
-
-  .gold-button {
-    padding: 11px 18px;
-    font-size: 12px;
-  }
-
-  .music-control {
-    bottom: 10px;
-    left: 10px;
-  }
-
-  .message-card {
-    padding: 35px 22px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: .01ms !important;
-    transition-duration: .01ms !important;
-  }
-}
-
-/* AJUSTE DE PANTALLA COMPLETA EN CELULARES */
-
-@media (max-width: 650px) {
-
-  .experience {
-    display: block;
-    width: 100%;
-    min-height: 100svh;
-    padding: 0;
-  }
-
-  .bouquet-scene {
-    width: 100%;
-    height: 100svh;
-    min-height: 600px;
-    aspect-ratio: auto;
-    border-radius: 0;
-    border: none;
-  }
-
-  .scene-image {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center;
-  }
-
-  .hotspots {
-    overflow: hidden;
-  }
-
-}
-
-
-/* =====================================
-   APERTURA MÁGICA DE LAS ROSAS
-===================================== */
-
-.rose-hotspot {
-  transition:
-    transform .45s cubic-bezier(.2,.8,.2,1),
-    background .4s ease,
-    box-shadow .4s ease,
-    border-color .4s ease;
-}
-
-.rose-hotspot.blooming {
-  animation: roseBloom 1s cubic-bezier(.2,.8,.2,1);
-}
-
-@keyframes roseBloom {
-  0% {
-    transform: translate(-50%, -50%) scale(.75) rotate(-12deg);
-    background: #ffe5ad00;
-  }
-
-  45% {
-    transform: translate(-50%, -50%) scale(1.35) rotate(8deg);
-    background: #ffe5ad55;
-    box-shadow: 0 0 35px #ffdfa9;
-  }
-
-  75% {
-    transform: translate(-50%, -50%) scale(.95) rotate(-4deg);
-  }
-
-  100% {
-    transform: translate(-50%, -50%) scale(1) rotate(0);
-  }
-}
-
-.rose-hotspot.discovered {
-  border-color: #ffe4ac;
-  background: #ffe5ad20;
-  box-shadow:
-    0 0 12px #ffd48b,
-    inset 0 0 12px #fff2;
-}
-
-/* =====================================
-   ENTRADA CINEMATOGRÁFICA DEL MENSAJE
-===================================== */
-
-.message-overlay.visible {
-  animation: overlayAppear .55s ease both;
-}
-
-.message-card {
-  transform-origin: center;
-}
-
-.message-overlay.visible .message-card {
-  animation: messageReveal .75s cubic-bezier(.16,1,.3,1) both;
-}
-
-@keyframes overlayAppear {
-  from {
-    opacity: 0;
-    backdrop-filter: blur(0);
-  }
-
-  to {
-    opacity: 1;
-    backdrop-filter: blur(9px);
-  }
-}
-
-@keyframes messageReveal {
-  0% {
-    opacity: 0;
-    transform: translateY(45px) scale(.82) rotate(-2deg);
-  }
-
-  65% {
-    opacity: 1;
-    transform: translateY(-5px) scale(1.03) rotate(1deg);
-  }
-
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1) rotate(0);
-  }
-}
-
-/* Flor decorativa de la tarjeta */
-
-.message-flower {
-  display: inline-block;
-  animation: flowerTurn 5s ease-in-out infinite;
-  filter: drop-shadow(0 0 12px #e9aab8);
-}
-
-@keyframes flowerTurn {
-  0%, 100% {
-    transform: rotate(-8deg) scale(1);
-  }
-
-  50% {
-    transform: rotate(8deg) scale(1.12);
-  }
-}
-
-/* Brillo del contador */
-
-.live-counter {
-  transition: box-shadow .4s ease;
-}
-
-.live-counter.complete {
-  animation: counterCelebrate 1.5s ease-in-out infinite;
-}
-
-@keyframes counterCelebrate {
-  0%, 100% {
-    box-shadow: 0 0 20px #e8c58e66;
-  }
-
-  50% {
-    box-shadow:
-      0 0 35px #ffdf9c,
-      inset 0 0 20px #e8c58e44;
-  }
-}
-
-/* Animación de los pétalos */
-
-.petal {
-  will-change: transform, opacity;
-  text-shadow: 0 0 8px #f5c6a0;
-}
-
-/* Botón de carta final */
-
-#finalButton {
-  animation: finalButtonAppear .9s cubic-bezier(.16,1,.3,1) both;
-}
-
-@keyframes finalButtonAppear {
-  from {
-    opacity: 0;
-    transform: translate(-50%, 20px) scale(.8);
-  }
-
-  to {
-    opacity: 1;
-    transform: translate(-50%, 0) scale(1);
-  }
-}
-
-/* EFECTO VISIBLE AL DESCUBRIR UNA ROSA */
-
-.rose-hotspot {
-  overflow: visible;
-}
-
-.rose-hotspot.blooming {
-  animation: roseTouch .85s ease-out both !important;
-}
-
-.rose-hotspot.blooming::before {
-  content: "";
-  position: absolute;
-  inset: -35%;
-  border: 2px solid #ffe7ae;
-  border-radius: 50%;
-  animation: roseRing .85s ease-out both;
-  pointer-events: none;
-}
-
-.rose-hotspot.blooming::after {
-  content: "✧";
-  position: absolute;
-  inset: -50%;
-  display: grid;
-  place-items: center;
-  color: #fff0bd;
-  font-size: 32px;
-  text-shadow: 0 0 12px #ffe1a1;
-  animation: roseSparkle .85s ease-out both;
-  pointer-events: none;
-}
-
-@keyframes roseTouch {
-  0% {
-    transform: translate(-50%, -50%) scale(.8);
-  }
-  45% {
-    transform: translate(-50%, -50%) scale(1.35);
-  }
-  100% {
-    transform: translate(-50%, -50%) scale(1);
-  }
-}
-
-@keyframes roseRing {
-  0% {
-    opacity: 0;
-    transform: scale(.3);
-  }
-  30% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-    transform: scale(2.2);
-  }
-}
-
-@keyframes roseSparkle {
-  0% {
-    opacity: 0;
-    transform: scale(.3) rotate(-30deg);
-  }
-  40% {
-    opacity: 1;
-    transform: scale(1.3) rotate(20deg);
-  }
-  100% {
-    opacity: 0;
-    transform: scale(1.8) rotate(60deg);
-  }
-}
-
-
-.rose-hotspot {
-  overflow: visible !important;
-  z-index: 8;
-}
-
-.rose-hotspot.blooming {
-  animation: roseTouch 900ms ease-out !important;
-}
-
-@keyframes roseTouch {
-  0% {
-    transform: translate(-50%, -50%) scale(1);
-    filter: brightness(1);
-  }
-
-  45% {
-    transform: translate(-50%, -50%) scale(1.3);
-    filter: brightness(1.6);
-  }
-
-  100% {
-    transform: translate(-50%, -50%) scale(1);
-    filter: brightness(1);
-  }
-}
-
-/* =================================
-   GRAN CELEBRACIÓN DE LAS 21 ROSAS
-================================= */
-
-.bouquet-scene.celebrating::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 15;
-  pointer-events: none;
-  background: radial-gradient(
-    circle,
-    #ffe6b966 0%,
-    #e9aab833 40%,
-    transparent 75%
-  );
-  animation: bouquetCelebration 3s ease-in-out;
-}
-
-@keyframes bouquetCelebration {
-  0% {
-    opacity: 0;
-    transform: scale(.7);
-  }
-  40% {
-    opacity: 1;
-    transform: scale(1.1);
-  }
-  100% {
-    opacity: 0;
-    transform: scale(1.4);
-  }
-}
-
-/* Botón de la carta */
-
-#finalButton {
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 1s ease, filter .5s ease;
-}
-
-#finalButton.ready {
-  opacity: 1;
-  pointer-events: auto;
-  animation: finalArrival 1.2s ease both;
-}
-
-@keyframes finalArrival {
-  0% {
-    transform: translate(-50%, 30px) scale(.8);
-    filter: blur(5px);
-  }
-  70% {
-    transform: translate(-50%, -5px) scale(1.06);
-    filter: blur(0);
-  }
-  100% {
-    transform: translate(-50%, 0) scale(1);
-  }
-}
-
-/* Entrada de la carta */
-
-.final-overlay {
-  background: #170c16ed;
-}
-
-.final-card {
-  border: 1px solid #e8c58e;
-  box-shadow:
-    0 0 30px #e8c58e33,
-    0 25px 90px #0009;
-}
-
-.final-overlay.visible .final-card {
-  animation: letterReveal 1.4s cubic-bezier(.16,1,.3,1) both;
-}
-
-@keyframes letterReveal {
-  from {
-    opacity: 0;
-    transform: translateY(70px) scale(.8) rotate(-3deg);
-    filter: blur(8px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1) rotate(0);
-    filter: blur(0);
-  }
-}
-
-.final-card .message-flower {
-  animation: finalFlower 3s ease-in-out infinite;
-}
-
-@keyframes finalFlower {
-  0%, 100% {
-    transform: scale(1) rotate(-8deg);
-    filter: drop-shadow(0 0 5px #e8c58e);
-  }
-  50% {
-    transform: scale(1.2) rotate(8deg);
-    filter: drop-shadow(0 0 20px #e8c58e);
-  }
-}
-
-/* ==========================================
-   NUEVA PORTADA — ESTILO ROMÁNTICO PREMIUM
-========================================== */
-
-.start-cover {
-  background:
-    radial-gradient(ellipse at 50% 35%,
-      #e8aaba33 0%,
-      transparent 55%),
-    radial-gradient(ellipse at 10% 90%,
-      #e8c58e22 0%,
-      transparent 45%),
-    linear-gradient(
-      145deg,
-      #351923c9,
-      #713d50b8,
-      #351923d9
-    );
-
-  backdrop-filter: blur(3px);
-  -webkit-backdrop-filter: blur(3px);
-  overflow: hidden;
-}
-
-/* Brillo decorativo de la portada */
-.start-cover::before {
-  content: "";
-  position: absolute;
-  inset: 12px;
-  border: 1px solid #e8c58e55;
-  border-radius: 12px;
-  pointer-events: none;
-  box-shadow:
-    inset 0 0 35px #e8c58e0d,
-    0 0 25px #e8c58e12;
-}
-
-/* Luz ambiental */
-.start-cover::after {
-  content: "";
-  position: absolute;
-  width: 320px;
-  height: 320px;
-  left: 50%;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  background: radial-gradient(
-    circle,
-    #f4b5c422,
-    transparent 70%
-  );
-  pointer-events: none;
-}
-
-.cover-content {
-  position: relative;
-  z-index: 2;
-  width: min(440px, 90%);
-  padding: 38px 25px;
-  border: 1px solid #f4d7a555;
-  border-radius: 24px;
+  padding: 45px 25px;
 
   background: linear-gradient(
     145deg,
-    #fff1f21c,
-    #ffffff08
+    #ffffff,
+    #fff8fb
   );
 
-  box-shadow:
-    0 15px 50px #16091033,
-    inset 0 1px 0 #ffffff30;
-
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-
-/* ==========================================
-   CARTAS — EFECTO CRISTAL TRANSLÚCIDO
-========================================== */
-
-.message-card,
-.final-card {
-  position: relative;
-
-  background: linear-gradient(
-    145deg,
-    #f9dce52e,
-    #6e354b9c 55%,
-    #351b2cba
-  );
-
-  color: #fff3ed;
-
-  border: 1px solid #e8c58e99;
-  border-radius: 25px;
+  border: 1px solid #eadce3;
+  border-radius: 15px;
 
   box-shadow:
-    0 25px 80px #0008,
-    0 0 30px #e8c58e20,
-    inset 0 1px 0 #ffffff45;
-
-  backdrop-filter: blur(22px) saturate(145%);
-  -webkit-backdrop-filter: blur(22px) saturate(145%);
+    0 20px 60px rgba(126, 82, 101, 0.10),
+    0 4px 15px rgba(126, 82, 101, 0.04);
 
   overflow: hidden;
+
+  animation: cardEntrance 1.2s ease both;
 }
 
-/* Reflejo superior de cristal */
-.message-card::before,
-.final-card::before {
+/* BORDE INTERIOR */
+
+.card-decoration {
+  position: absolute;
+  inset: 10px;
+
+  border: 1px solid #f0e4e9;
+  border-radius: 9px;
+
+  pointer-events: none;
+}
+
+/* BRILLO DE LA TARJETA */
+
+.card-decoration::after {
   content: "";
   position: absolute;
-  top: 0;
-  left: 8%;
-  width: 84%;
-  height: 1px;
+
+  top: -100%;
+  left: -80%;
+
+  width: 50%;
+  height: 300%;
+
   background: linear-gradient(
     90deg,
     transparent,
-    #fff4e8bb,
+    rgba(255,255,255,.9),
     transparent
   );
-  pointer-events: none;
+
+  transform: rotate(25deg);
+
+  animation: cardShine 3s ease 1.2s forwards;
 }
 
-/* Títulos de las cartas */
-.message-card h2,
-.final-card h2,
-.final-card h3 {
-  color: #f8d5bd;
-  text-shadow: 0 2px 15px #e8c58e33;
+/* CONTENIDO */
+
+.final-content {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 15px;
+  text-align: center;
+
+  animation: textEntrance 1.5s ease both;
 }
 
-/* Texto de las cartas */
-.message-card p,
+/* CORAZÓN SUPERIOR */
+
+.small-heart {
+  color: #c58ca0;
+  font-family: Georgia, serif;
+  font-size: 27px;
+
+  animation: floatingHeart 3s ease-in-out infinite;
+}
+
+/* PRIMERA FRASE */
+
+.final-card h2 {
+  font-family: "Montserrat", sans-serif;
+
+  font-size: clamp(13px, 3.5vw, 16px);
+  font-weight: 400;
+
+  letter-spacing: 1.5px;
+
+  color: #8f7b83;
+}
+
+/* MENSAJE PRINCIPAL */
+
 .final-card p {
-  color: #fff0eb;
+  font-family: "Great Vibes", cursive;
+
+  font-size: clamp(47px, 10vw, 65px);
+  font-weight: 400;
+
+  line-height: 1.2;
+
+  color: #a66d83;
+
+  text-shadow:
+    0 4px 15px rgba(166, 109, 131, .12);
 }
 
-/* Número de rosa */
-.message-number {
-  color: #f5d49b;
+/* CORAZÓN INFERIOR */
+
+.final-heart {
+  font-size: 20px;
+  color: #c58ca0;
+
+  animation: heartPulse 2s ease-in-out infinite;
 }
 
-/* Firma */
-.signature {
-  color: #f4c3ce;
-}
+/* ANIMACIONES */
 
-/* Botón de cerrar */
-.close-button {
-  color: #f8d9c2;
-  text-shadow: 0 0 12px #e8c58e66;
-}
-
-/* Ajuste para pantallas pequeñas */
-@media (max-width: 650px) {
-  .cover-content {
-    width: 90%;
-    padding: 28px 18px;
-    border-radius: 20px;
-  }
-
-  .message-card,
-  .final-card {
-    padding: 32px 22px;
-    border-radius: 22px;
-  }
-}
-
-/* =====================================
-   ROSA ROSADA — IDENTIDAD VISUAL
-===================================== */
-
-.cover-rose {
-  width: clamp(90px, 16vw, 145px);
-  height: auto;
-  object-fit: contain;
-  margin: 0 auto 15px;
-  filter:
-    drop-shadow(0 0 12px #f4b5c4aa)
-    drop-shadow(0 0 25px #e8c58e44);
-  mix-blend-mode: screen;
-  animation: coverRoseFloat 4s ease-in-out infinite;
-}
-
-.message-flower {
-  display: block;
-  width: clamp(105px, 22vw, 145px);
-  height: auto;
-  object-fit: contain;
-  margin: 0 auto 12px;
-  filter:
-    drop-shadow(0 0 12px #f4b5c4aa)
-    drop-shadow(0 0 24px #e8c58e55);
-  mix-blend-mode: screen;
-}
-
-/* La rosa florece al abrir cada carta */
-.message-overlay.visible .message-flower,
-.final-overlay.visible .message-flower {
-  animation: pinkRoseBloom 1.35s cubic-bezier(.16,1,.3,1) both;
-}
-
-@keyframes pinkRoseBloom {
-  0% {
+@keyframes cardEntrance {
+  from {
     opacity: 0;
-    transform: scale(.45) translateY(18px);
-    filter: blur(8px) drop-shadow(0 0 0 transparent);
+    transform: translateY(35px) scale(.94);
   }
 
-  65% {
+  to {
     opacity: 1;
-    transform: scale(1.12) translateY(-3px);
-    filter: blur(0) drop-shadow(0 0 20px #f4b5c4aa);
-  }
-
-  100% {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-    filter:
-      blur(0)
-      drop-shadow(0 0 12px #f4b5c4aa)
-      drop-shadow(0 0 24px #e8c58e55);
+    transform: translateY(0) scale(1);
   }
 }
 
-@keyframes coverRoseFloat {
+@keyframes textEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatingHeart {
   0%, 100% {
-    transform: translateY(0) rotate(-2deg);
+    transform: translateY(0);
   }
 
   50% {
-    transform: translateY(-7px) rotate(2deg);
+    transform: translateY(-7px);
   }
 }
 
-@media (max-width: 650px) {
-  .cover-rose {
-    width: 95px;
+@keyframes heartPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: .7;
   }
 
-  .message-flower {
-    width: 110px;
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
   }
 }
 
-
-
-/* =====================================
-   CORRECCIÓN DEL SCROLL DE LA CARTA FINAL
-===================================== */
-
-.final-overlay {
-  display: none;
-  align-items: flex-start;
-  justify-content: center;
-  overflow-y: auto;
-  overflow-x: hidden;
-  padding: 20px 12px;
-  -webkit-overflow-scrolling: touch;
-  overscroll-behavior-y: contain;
-}
-
-.final-overlay.visible {
-  display: flex;
-}
-
-.final-card {
-  width: min(460px, 100%);
-  max-height: none;
-  height: auto;
-  overflow: visible;
-  margin: auto;
-  flex-shrink: 0;
-}
-
-@media (max-width: 650px) {
-  .final-overlay {
-    padding: 15px 10px;
-    align-items: flex-start;
+@keyframes cardShine {
+  from {
+    left: -80%;
   }
 
+  to {
+    left: 150%;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
   .final-card {
-    max-height: none;
-    overflow: visible;
-    margin: 0 auto;
-    padding: 32px 20px;
+    min-height: 225px;
+    padding: 35px 18px;
+  }
+
+  .final-card p {
+    font-size: 48px;
+  }
+
+  .final-card h2 {
+    letter-spacing: 1px;
+  }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
   }
 }
